@@ -1,3 +1,0 @@
-hi this is one.txt
-
-i think everything is working well.
